@@ -1,1 +1,1 @@
-Start with the **[miniwdl documentation](https://miniwdl.readthedocs.io/en/latest/)**. We use this wiki just to record development processes & other internal notes.
+Start with the **[miniwdl documentation](https://miniwdl.readthedocs.io/en/latest/)**. We use this wiki just for internal notes.
