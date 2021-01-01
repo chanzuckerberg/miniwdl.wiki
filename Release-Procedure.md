@@ -1,5 +1,5 @@
 1. review requirements.txt, update pins as needed
-1. `git tag vX.Y.Z` on main branch
+1. `git tag -a vX.Y.Z` on main branch
 1. push to GitHub & await CI success
 1. fast-forward `release` and `vX.Y` branches to the `vX.Y.Z` tag; push them to GitHub.
 1. release to PyPI: `make pypi`
