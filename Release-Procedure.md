@@ -1,3 +1,4 @@
+1. run unit tests on macOS (manual)
 1. review requirements.txt, update pins as needed
 1. `git tag -a vX.Y.Z` on main branch
 1. push to GitHub & await CI success
