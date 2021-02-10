@@ -7,3 +7,11 @@
 1. create & groom [GitHub Release](https://github.com/chanzuckerberg/miniwdl/releases)
 1. conda: merge the automatic PR opened on [miniwdl-feedstock](https://github.com/conda-forge/miniwdl-feedstock), updating dependency versions as needed; double-check the conda-forge build succeeds after merging.
 1. double-check [documentation](https://miniwdl.readthedocs.io/en/latest/) auto-updated, or otherwise troubleshoot [Read the Docs](https://readthedocs.org/projects/miniwdl/) build
+1. smoke tests:
+   ```
+   docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock -v /tmp:/tmp ubuntu:18.04 \
+     bash -c 'apt-get -qq update && apt-get install -y python3-pip && pip3 install miniwdl && miniwdl run_self_test'
+
+   docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock -v /tmp:/tmp continuumio/miniconda3 \
+     bash -c 'conda install -y -c conda-forge miniwdl && miniwdl run_self_test'
+   ```
