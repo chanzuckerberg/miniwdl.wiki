@@ -1,5 +1,6 @@
-1. run unit tests on macOS (manual)
 1. review requirements.txt, update pins as needed
+1. bump downloader docker image RepoDigests
+1. run unit tests on macOS (manual)
 1. `git tag -a vX.Y.Z` on main branch
 1. push to GitHub & await CI success
 1. fast-forward `release` and `vX.Y` branches to the `vX.Y.Z` tag; push them to GitHub.
