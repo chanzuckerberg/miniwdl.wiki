@@ -1,5 +1,6 @@
 1. review requirements.txt, update pins as needed
 1. bump downloader docker image versions in default.cfg, including [occasional rebuild of miniwdl_tools](https://github.com/chanzuckerberg/miniwdl/tree/main/tools_image)
+1. test alternate backends: `prove -v tests/{podman,singularity.t}`
 1. manual macOS testing: `make unit_tests`
 1. `git tag -a vX.Y.Z` on main branch
 1. push to GitHub & await CI success
