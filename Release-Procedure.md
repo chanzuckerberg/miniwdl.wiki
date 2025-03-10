@@ -14,6 +14,6 @@
    docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock -v /tmp:/tmp ubuntu:20.04 \
      bash -c 'apt-get -qq update && apt-get install -y python3-pip && pip3 install miniwdl && miniwdl run_self_test'
 
-   docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock -v /tmp:/tmp continuumio/miniconda3 \
+   docker run --rm -it -v /var/run/docker.sock:/var/run/docker.sock -v /tmp:/tmp condaforge/miniforge3 \
      bash -c 'conda install -y -c conda-forge miniwdl && miniwdl run_self_test'
    ```
